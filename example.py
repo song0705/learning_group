@@ -13,8 +13,8 @@ import asyncio
 load_dotenv() 
 api_key = os.getenv('SILICONFLOW_API_KEY')
 
-logfire.configure()
-logfire.instrument_pydantic_ai()
+# logfire.configure()
+# logfire.instrument_pydantic_ai()
 
 llm = OpenAIChatModel(
     'Qwen/Qwen3-30B-A3B-Instruct-2507',
